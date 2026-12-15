@@ -1,0 +1,17 @@
+{
+  "name": "myvaktime-wa",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare-wasm": "cp node_modules/@oxidezap/whatsapp-rust-bridge/dist/whatsapp_rust_bridge_bg.wasm src/bridge.wasm",
+    "deploy": "npm run prepare-wasm && wrangler deploy",
+    "build": "npm run prepare-wasm"
+  },
+  "dependencies": {
+    "@oxidezap/baileyrs": "0.4.3",
+    "qrcode-svg": "1.1.0"
+  },
+  "devDependencies": {
+    "wrangler": "4.173.1"
+  }
+}
